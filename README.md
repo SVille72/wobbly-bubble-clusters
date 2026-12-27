@@ -10,9 +10,9 @@ Instead of a cosmological constant ($\Lambda$), cosmic expansion is driven by th
 
 ## Documents & References (`/papers`)
 * **Draft v6 (`Wobbly-Bubble-Clusters_v6.pdf`):** Theoretical formulation and foundational tests (Experiments 1–8: Pantheon+ quadrupole anisotropy, elastic tension fit, CMB Cold Spot contact model, E-mode polarization, NANOGrav pulsar timing, JWST galaxy ages, and $l=4$ subvoid coupling).
-* **Draft v7 (`Wobbly-Bubble-Clusters_v7.pdf`):** Extended observational consistency tests (Experiments 9–15: JWST Tolman surface brightness, Pantheon+ supernova light-curve time dilation, Planck $\theta_*$ & DESI DR1 BAO, DES/BOSS stacked supervoid comparison, Big Bang Nucleosynthesis, $f\sigma_8$ growth rate, and low-$\ell$ CMB quadrupole suppression).
-* **Comparative Supplement (`Wobbly-Bubble-Clusters_Comparative_Analysis_v8_Supplement-v2.pdf`):** Literature comparison against *Strained State Cosmology* (Tartaglia & Radicella) and eternal-inflation bubble collision models (Feeney et al., Czech et al., Wainwright et al.).
-* **BibTeX Catalog (`Wobbly-Bubble-Clusters_References.bib`):** Full bibliography with arXiv and DOI identifiers.
+* **Draft v7.1 (`Wobbly-Bubble-Clusters_v7.1_DESI_DR2.pdf`):** Extended observational consistency tests (Experiments 9–15: JWST Tolman surface brightness, Pantheon+ supernova light-curve time dilation, Planck $\theta_*$ & **DESI DR2 (2025)** BAO distance ratios, DES/BOSS stacked supervoid comparison, Big Bang Nucleosynthesis, $f\sigma_8$ growth rate, and low-$\ell$ CMB quadrupole suppression).
+* **Comparative Supplement (`Wobbly-Bubble-Clusters_Comparative_Analysis_v8_Supplement-v3.pdf`):** Literature comparison against *Strained State Cosmology* (Tartaglia & Radicella), eternal-inflation bubble collision models (Feeney et al., Czech et al., Wainwright et al.), cosmic texture lensing forecasts (Farhang & Movahed 2021; da Silveira Ferreira & Owusu 2026), Pantheon+ anisotropy (Sah et al. 2025), and DESI DR2 dynamical dark-energy constraints (DESI Collaboration 2025).
+* **BibTeX Catalog (`Wobbly-Bubble-Clusters_References_v2.bib`):** Full bibliography with arXiv and DOI identifiers.
 
 ## Summary of Empirical Benchmarks (Experiments 1–15)
 
@@ -28,27 +28,27 @@ Instead of a cosmological constant ($\Lambda$), cosmic expansion is driven by th
 | **8** | Spin-2 Shear E-Mode Prediction | $+2.093\,\mu\mathrm{K}$ at $5.22^\circ$; $-0.119\,\mu\mathrm{K}$ at $15.75^\circ$ | Falsification target for Simons Observatory / CMB-S4 |
 | **9** | JWST Tolman Surface Brightness | $\Delta\mu_{\mathrm{SB}} = -2.82$ to $-3.27\,\mathrm{mag}$ | $13.4\times\text{–}20.4\times$ brightness boost at $z > 10$ |
 | **10** | Pantheon+ Light-Curve Time Dilation | $b = 1.1842 \pm 0.0247$ ($N=1590$) | Confirms temporal stretching; rules out tired light |
-| **11** | Planck $\theta_*$ & DESI DR1 BAO | $\theta_* = 0.5939^\circ$ ($-0.43\%$); $\chi^2_{\mathrm{BAO}} = 5.29$ | Confirms $H_{0,\mathrm{glob}} = 67.4$ vs. local gradient $73.59$ |
+| **11** | Planck $\theta_*$ & **DESI DR2 (2025)** BAO | $\theta_* = 0.5939^\circ$ ($-0.43\%$); $\chi^2_{\mathrm{BAO}} = 4.80$ vs. $29.47$ | Confirms $H_{0,\mathrm{glob}} = 67.4$ vs. local gradient $73.59$ |
 | **12** | DES/BOSS Stacked Supervoids | $12.8\times$ weaker amp.; $3.40\sigma$ $k_{\mathrm{stiff}}$ diff. | Distinguishes external collision from internal voids |
 | **13** | Big Bang Nucleosynthesis (BBN) | $\Delta N_{\mathrm{eff}} = 8.66 \times 10^{-30} \ll 0.28$ | Primordial $^4\mathrm{He}$ and $\mathrm{D/H}$ untouched |
 | **14** | 14 RSD Surveys ($f\sigma_8$) | $\chi^2 = 10.37$ vs. $11.18$ ($\Lambda$CDM) | Alleviates late-time $S_8$ clustering tension ($\sigma_8 = 0.785$) |
 | **15** | Planck Low-$\ell$ TT ($\ell = 2\text{–}30$) | $D_2 = 666.8\,\mu\mathrm{K}^2$ vs. $1019.7\,\mu\mathrm{K}^2$ | Finite bubble IR cutoff ($R \approx 14.5\,\mathrm{Gpc}$) suppresses $D_2$ |
 
-## Quickstart: Running the Verification Scripts
+## Quickstart: Running the Verification Scripts (`/scripts`)
 
 1. Clone the repository and install dependencies:
    ```bash
-   git clone https://github.com
+   git clone https://github.com/SVille72/wobbly-bubble-clusters.git
    cd wobbly-bubble-clusters
    pip install -r requirements.txt
    ```
 2. For Pantheon+ scripts (Experiments 1, 2, and 10), clone the official Pantheon+ data release into the working directory:
    ```bash
-   git clone --depth 1 https://github.com
+   git clone --depth 1 https://github.com/PantheonPlusSH0ES/DataRelease.git
    ```
-3. Run any individual experiment script from `/scripts`:
+3. Run any individual experiment script from `/scripts` (including intermediate validation versions `a/b/c`):
    ```bash
-   python scripts/exp03_cold_spot_fit.py
+   python scripts/exp11c_desi_dr2_bao_test-v2.py
    ```
 
 ## Feedback & Contact
