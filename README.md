@@ -1,10 +1,40 @@
 # Wobbly-Bubble-Clusters Cosmology
 
-**Author:** SVille72 (Amateur Astronomer / Cosmology Enthusiast, Finland)  
+**Author:** Ville Saari (`SVille72`, Amateur Astronomer / Cosmology Enthusiast, Helsinki, Finland)  
 **Status:** Exploratory Phenomenological Model & Reproducible Computational Tests (v6–v8)
 
-## Overview
-*Wobbly-Bubble-Clusters* is an exploratory cosmological model investigating whether late-time cosmic acceleration, directional Hubble-flow anisotropy, and large-angle Cosmic Microwave Background (CMB) anomalies can be described through the thin-membrane elastodynamics of a finite, rotating cosmic bubble interacting with neighboring bubbles in a cluster.
+---
+
+## Plain-Language Summary: Does Our Universe Live Inside a Giant Cluster of Soap Bubbles?
+
+![Artist's impression of an elastic universe bubble](images/wobbly_bubble_universe.jpg)
+*Artist's impression of an elastic universe bubble shaped by friction and collisions with neighboring bubbles, while its internal physics strives to pull it back toward its lowest-energy state: a sphere.*
+
+The current standard model of cosmology is an astonishingly accurate description of our universe, yet intriguing cracks have appeared in recent years. We still do not know what "dark energy"—the mysterious force accelerating cosmic expansion—actually is. Meanwhile, the James Webb Space Telescope (JWST) has discovered galaxies in the early universe that should not have had enough time to grow so large, and an unexplained cold void (the CMB Cold Spot) gapes in the cosmic microwave background.
+
+What if the answer to these puzzles lies not in exotic new particles, but in **the mechanical structure of spacetime itself**? That is the question explored by this computational modeling experiment, *Wobbly-Bubble-Clusters*.
+
+### A Mental Model: Spacetime as a Stretched Rubber Membrane
+In traditional cosmology, space is infinite and identical in every direction, pushed apart by mysterious dark energy. The *Wobbly-Bubble-Clusters* model turns this perspective upside down:
+
+* **We live inside a bubble:** Our entire observable universe (roughly 93 billion light-years across) is just one finite spacetime bubble inside a larger cluster of rotating, gently wobbling bubbles—much like a single bubble inside a giant soap foam, where air currents and nudges from neighboring bubbles cause its surface to ripple.
+* **A "rubber-band effect" replaces dark energy:** Imagine a flexible rubber membrane or balloon that has been squeezed into a small volume and wants to spring back to its natural resting size. According to the model's calculations, our bubble's current size is only about **11 percent** of its natural equilibrium radius. As the membrane strives toward its relaxed state, its own elastic restoring force (surface tension) pulls space apart at an accelerating rate—just like a stretched rubber band snapping back into shape. No separate dark energy is needed at all.
+
+### Four "Fingerprints" in the Sky
+When the model was tested against public satellite and telescope datasets, four intriguing coincidences emerged:
+
+1. **A Cosmic Bruise and Compression Ring (CMB Cold Spot):** Gently press two soft, flexible balloons against each other. At the point of contact, the membrane stretches thin (cooling the radiation), while displaced membrane material bunches up around the edges into a warm compression ring.
+2. **Directional Stretching of Supernovae – Like a Squeezed Beach Ball:** Measurements from 1,590 Type Ia supernovae reveal a subtle oval "wobble" whose compression axis points almost directly to the opposite side of the sky (169.8° away) from the Cosmic Cold Spot—just like a beach ball flattening on the opposite side when pressed.
+3. **Why James Webb's Galaxies Had Time to Grow Up:** Light traveling toward the tighter outer edge of the bubble undergoes an "elastic redshift," creating an optical illusion that makes distant galaxies look closer to the Big Bang than they really are. Accounting for this effect gives early JWST galaxies **over a billion years** to evolve.
+4. **Modern Galaxy Maps & Big Bang Nucleosynthesis:** Because membrane tension remains small and uniform in the early universe, Big Bang nuclear physics stays intact, while the late-time expansion curve matches the **DESI DR2 (2025)** survey of over 14 million galaxies and quasars even more closely than the standard model.
+
+### How Can the Model Be Proven Wrong?
+Because the Cold Spot arises from mechanical membrane stretching rather than a massive gravity well, background galaxies are not gravitationally lensed (matching current observations). Instead, membrane shear should imprint a sharp ring in the **polarization** of the cosmic microwave background around the Cold Spot at a radius of about **5.2°** (more than ten times the width of the full Moon). The **Simons Observatory** and **CMB-S4** will test this prediction over the coming years.
+
+---
+
+## Technical Overview
+*Wobbly-Bubble-Clusters* investigates whether late-time cosmic acceleration, directional Hubble-flow anisotropy, and large-angle Cosmic Microwave Background (CMB) anomalies can be described through the thin-membrane elastodynamics of a finite, rotating cosmic bubble interacting with neighboring bubbles in a cluster.
 
 Instead of a cosmological constant ($\Lambda$), cosmic expansion is driven by the elastic restoring tension of the spacetime membrane ($\Omega_{\mathrm{el}} = 0.687$, equilibrium radius $a_0 \approx 9.08$), while inter-bubble contact and internal subvoid stiffness variations generate directional strain and polarization signatures.
 
