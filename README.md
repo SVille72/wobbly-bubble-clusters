@@ -78,7 +78,7 @@ Instead of a cosmological constant ($\Lambda$), cosmic expansion is driven by th
    ```
 3. Run any individual experiment script from `/scripts` (including intermediate validation versions `a/b/c`):
    ```bash
-   python scripts/exp11c_desi_dr2_bao_test-v2.py
+   python scripts/exp11c_desi_dr2_bao_test.py
    ```
 
 ## Feedback & Contact
