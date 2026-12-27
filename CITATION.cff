@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "If you use this software, equations, or analysis scripts in your research, please cite it as below."
+authors:
+  - alias: "SVille72"
+title: "Wobbly-Bubble-Clusters: Cosmological Model of an Elastic, Rotating Bubble Cluster and Empirical Tests"
+version: 8.0.0
+date-released: 2026-12-27
+url: "https://github.com"
+license: MIT
