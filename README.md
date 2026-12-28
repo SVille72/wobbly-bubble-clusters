@@ -25,7 +25,7 @@ The current standard model of cosmology ($\Lambda$CDM) is an astonishingly accur
 | **`v9_expA` (v2)** | Pantheon+ (1,580 supernovae, $z > 0.01$), Cold Spot axis | $A_{\mathrm{CS}} = -0.0197 \pm 0.0071$ mag ($2.8\sigma$, $p = 0.0054$). $1.6\sigma$ without Pan-STARRS | Hint, to be tested with ZTF |
 | **`v9_expF`** | The same supernovae, compared with the CMB quadrupole | A stretch that starts late and stays would cause a quadrupole of 2,900 to 18,500 µK. About 10 µK is observed | Late stretch excluded |
 | **`v9_expD` (v3)** | Planck PR3 SMICA maps | $C_{\mathrm{pol}} = 0.005 \pm 0.021\ \mathrm{deg}^2$ | No ring seen. The hand-set value 0.12 is dropped |
-| **`v9_expE`** | ZTF SN Ia DR2, same axis | Rule fixed in advance, not yet run on real data | Next test |
+| **`v9_expE`** | ZTF SN Ia DR2, same axis | Rule committed on 28 December 2026, not yet run on real data | Next test |
 
 ### Corrected or withdrawn since v9.1
 * **The $13.39\sigma$ ring exclusion is withdrawn.** The v9.1 script measured angles from east instead of north and could not detect a ring. The repaired script excludes $C_{\mathrm{pol}} = 0.12$ at $5.3\sigma$ if the contact makes the whole Cold Spot, and at about $2\sigma$ if it makes half of it.
@@ -45,9 +45,8 @@ No new module or free parameter will be added before the ZTF test is done.
 ## Repository Structure
 
 ### 1. Papers & Bibliography (`/papers`)
-* **Main paper (`Wobbly-Bubble-Clusters_v9.2.pdf`):** the three tests, the corrections to v9.1 and the falsification rules.
+* **Main paper (`Wobbly-Bubble-Clusters-v9.2.pdf`):** the three tests, the corrections to v9.1 and the falsification rules.
 * **Bibliography (`Wobbly-Bubble-Clusters_References_v5.bib`):** 33 entries with DOI or arXiv identifiers.
-* **Comparative supplement (`Wobbly-Bubble-Clusters_Comparative_Analysis_v9.1_Supplement.pdf`):** comparison with related models in the literature. *Written for v9.1 and not yet updated. Where it differs from the v9.2 paper, the paper is right.*
 
 ### 2. Scripts (`/scripts`)
 * **`v9_expA_cold_spot_axis_quadrupole-v2.py`:** fits the supernova pattern on the Cold Spot axis ($l = 207.8^\circ$, $b = -56.3^\circ$) with the full Pantheon+ covariance and repeats it with every check quoted in the paper.
@@ -56,7 +55,7 @@ No new module or free parameter will be added before the ZTF test is done.
 * **`v9_expE_ztf_axis_test.py`:** the ZTF test, with its rule fixed before the data are examined.
 * **`v9_expF_stretch_history_vs_cmb.py`:** calculates the CMB quadrupole that a real stretch of space would cause.
 
-Experiment C is retired, because its temperature profile was typed in by hand. The v9.1 scripts, including the ring script with the error, stay available in the [v9.1 version of this repository](https://github.com/SVille72/wobbly-bubble-clusters/tree/4b3650bd51d8a0e25b6be6ef0238d3237d5fae10/scripts).
+Experiment C is retired, because its temperature profile was typed in by hand. The v9.1 scripts, including the ring script with the error, and the v9.1 comparative supplement stay available in the [v9.1 version of this repository](https://github.com/SVille72/wobbly-bubble-clusters/tree/4b3650bd51d8a0e25b6be6ef0238d3237d5fae10).
 
 ### 3. Outreach Articles (`/outreach`)
 * **English (`Does_Our_Universe_Live_Inside_a_Soap_Bubble_Cluster_EN_v4.pdf`)** and **Finnish (`Elaako_maailmankaikkeutemme_saippuakuplaryppaassa_FI_v4.pdf`):** popular articles about the picture. *Written before v9.2 and not yet updated, so they still give some withdrawn numbers.*
