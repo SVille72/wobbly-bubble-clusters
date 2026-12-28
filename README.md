@@ -57,6 +57,9 @@ The current standard model of cosmology ($\Lambda$CDM) is an astonishingly accur
 
 Experiment C is retired, because its temperature profile was typed in by hand. The v9.1 scripts, including the ring script with the error, and the v9.1 comparative supplement stay available in the [v9.1 version of this repository](https://github.com/SVille72/wobbly-bubble-clusters/tree/4b3650bd51d8a0e25b6be6ef0238d3237d5fae10).
 
+### 3. Outreach (`/outreach`)
+* **Blog post ([`I_tested_my_soap-bubble_universe.pdf`](outreach/I_tested_my_soap-bubble_universe.pdf)):** how a hobbyist and an AI tested this model, what went wrong and what was left. No math needed.
+
 ---
 
 ## Quickstart
