@@ -37,8 +37,8 @@ What if part of the answer lies not in exotic new particles, but in **the mechan
 * **`v9_expD_planck_pr3_cold_spot_emode.py`:** Downloads the official ESA Planck PR3 SMICA full-sky temperature and polarization FITS map (`COM_CMB_IQU-smica_2048_R3.00_full.fits`) and polarization mask, samples 400 high-latitude control apertures, and tests the Cold Spot temperature profile and tangential E-mode ring prediction directly against Planck polarization data.
 
 ### 3. Outreach & Popular Science (`/outreach`)
-* **`Elaako_maailmankaikkeutemme_saippuakuplaryppaassa_FI_v2.pdf`:** Layperson article in Finnish.
-* **`Does_Our_Universe_Live_Inside_a_Soap_Bubble_Cluster_EN_v2.pdf`:** Layperson article in English.
+* **`Elaako_maailmankaikkeutemme_saippuakuplaryppaassa_FI_v3.pdf`:** Layperson article in Finnish.
+* **`Does_Our_Universe_Live_Inside_a_Soap_Bubble_Cluster_EN_v3.pdf`:** Layperson article in English.
 
 ---
 
