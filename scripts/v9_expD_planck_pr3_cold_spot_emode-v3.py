@@ -210,10 +210,25 @@ def main(wmap=False):
     print(f"C_pol = 0.12 deg^2 predicts a ring of {ring_v6.max():+.2f} uK at {fine[ring_v6.argmax()]:.1f} deg")
     print(f"C_pol = {c_pol:+.4f} +- {c_err:.4f} deg^2 (null test on B: {c_null:+.4f} +- {n_err:.4f})")
     print(f"  -> {abs(c_pol) / c_err:.1f} sigma from zero, {abs(0.12 - c_pol) / c_err:.1f} sigma from 0.12")
+
+    # The line above takes the temperature shape as exact. Here the shape is refitted for each C_pol, with the
+    # temperature and polarization rings and all their correlations in one fit. This allows for part of the
+    # Cold Spot being an ordinary CMB fluctuation, which would make the contact, and its ring, weaker.
+    WJ = np.linalg.cholesky(np.linalg.inv(np.cov(np.hstack([T_ctrl, E_ctrl]).T))).T
+    def ring_bins(p):
+        return np.array([np.average(shear_ring(f, *p), weights=f)
+                         for f in (fine[(fine >= a) & (fine < b)] for a, b in zip(theta_bins, theta_bins[1:]))])
+    def joint(c):
+        run = lambda x0: least_squares(lambda p: WJ @ np.r_[T_cs - contact_profile(theta_centers, *p), E_cs - c * ring_bins(p)],
+                                       x0, bounds=([0, 2, -1], [600, 20, 5]))
+        return 2.0 * min(run(x0).cost for x0 in ([110, 5.5, 0.7], [140, 7.5, 0.7], [60, 8.0, 1.0], shape))
+    diff = joint(0.12) - joint(0.0)
+    joint_sigma = float(np.sign(diff) * np.sqrt(abs(diff)))
+    print(f"  with the temperature shape free: C_pol = 0.12 fits {'worse' if diff > 0 else 'better'} than no ring, by {abs(joint_sigma):.1f} sigma")
     os.makedirs("results_v9.2", exist_ok=True)
     json.dump(dict(map=label, theta=theta_centers.tolist(), T=T_cs.tolist(), T_err=T_err.tolist(), E=E_cs.tolist(), E_err=E_err.tolist(),
                    B=B_cs.tolist(), B_err=B_err.tolist(), shape=shape.tolist(), chi2=chi2_c, chi2_fixed_shape=chi2_old, p_fixed_shape=p_old,
-                   T_amp_fixed_shape=float(old.x[0]), C_pol=[c_pol, c_err], null_B=[c_null, n_err]),
+                   T_amp_fixed_shape=float(old.x[0]), C_pol=[c_pol, c_err], null_B=[c_null, n_err], sigma_012_against_no_ring_shape_free=joint_sigma),
               open("results_v9.2/expD_wmap.json" if wmap else "results_v9.2/expD_planck.json", "w"), indent=1)
 
     fig, (ax1, ax2) = plt.subplots(1, 2, figsize=(13, 5.2))
