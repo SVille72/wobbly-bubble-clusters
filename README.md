@@ -57,8 +57,6 @@ No new module or free parameter will be added before the ZTF test is done.
 
 Experiment C is retired, because its temperature profile was typed in by hand. The v9.1 scripts, including the ring script with the error, and the v9.1 comparative supplement stay available in the [v9.1 version of this repository](https://github.com/SVille72/wobbly-bubble-clusters/tree/4b3650bd51d8a0e25b6be6ef0238d3237d5fae10).
 
-### 3. Outreach Articles (`/outreach`)
-* **English (`Does_Our_Universe_Live_Inside_a_Soap_Bubble_Cluster_EN_v4.pdf`)** and **Finnish (`Elaako_maailmankaikkeutemme_saippuakuplaryppaassa_FI_v4.pdf`):** popular articles about the picture. *Written before v9.2 and not yet updated, so they still give some withdrawn numbers.*
 
 ---
 
