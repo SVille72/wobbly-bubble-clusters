@@ -27,7 +27,7 @@ What if part of the answer lies not in exotic new particles, but in **the mechan
 
 ### 1. Papers & References (`/papers`)
 * **`Wobbly-Bubble-Clusters_v9.pdf`:** Consolidated, audited main study (combining and revising former drafts v6 and v7.1 across Modules I–III, including all 4 figures, exact distance integrals, and direct Planck PR3 FITS benchmarks).
-* **`Wobbly-Bubble-Clusters_Comparative_Analysis_v9_Supplement_v2.pdf`:** Literature comparison contrasting the surviving covariant elastic equation of state and Cold Spot axis-locked anisotropy against relativistic elastic dark energy (Bucher & Spergel 1999; Battye & Moss 2007, 2009), *Strained State Cosmology* (Tartaglia & Radicella 2010), eternal-inflation bubble collisions (Feeney et al. 2011; Czech et al. 2010; Wainwright et al. 2014), Pantheon+ anisotropy (Sah et al. 2025), and DESI DR2 BAO constraints (DESI Collaboration 2025).
+* **`Wobbly-Bubble-Clusters_Comparative_Analysis_v9_Supplement-v2.pdf`:** Literature comparison contrasting the surviving covariant elastic equation of state and Cold Spot axis-locked anisotropy against relativistic elastic dark energy (Bucher & Spergel 1999; Battye & Moss 2007, 2009), *Strained State Cosmology* (Tartaglia & Radicella 2010), eternal-inflation bubble collisions (Feeney et al. 2011; Czech et al. 2010; Wainwright et al. 2014), Pantheon+ anisotropy (Sah et al. 2025), and DESI DR2 BAO constraints (DESI Collaboration 2025).
 * **`Wobbly-Bubble-Clusters_References_v3.bib`:** Complete BibTeX catalog with arXiv and DOI identifiers.
 
 ### 2. Reproducible v9 Verification Scripts (`/scripts`)
