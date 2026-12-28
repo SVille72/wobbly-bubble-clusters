@@ -1,69 +1,85 @@
 # Wobbly-Bubble-Clusters Cosmology
 
-**Author:** Ville Saari (SVille72 — Amateur Astronomer, Helsinki, Finland)  
-**Status:** Exploratory Phenomenological Model & Reproducible v9.1 Computational Tests
+**Author:** Ville Saari (SVille72, Amateur Astronomer, Helsinki, Finland)  
+**Status:** Exploratory phenomenological model with reproducible v9.2 tests. Not peer reviewed.
 
 ![Wobbly Bubble Universe Cluster](images/wobbly_bubble_universe.jpg)
 
 ## Does Our Universe Live Inside a Giant Cluster of Soap Bubbles?
-The current standard model of cosmology ($\Lambda$CDM) is an astonishingly accurate description of our universe, yet intriguing cracks have appeared in recent years. We still do not know what "dark energy"—the mysterious force accelerating cosmic expansion—actually is, and an unexplained cold anomaly (the CMB Cold Spot) sits in the cosmic microwave background.
+The current standard model of cosmology ($\Lambda$CDM) is an astonishingly accurate description of our universe, yet some questions remain open. We still do not know what "dark energy", the mysterious force accelerating cosmic expansion, actually is, and an unexplained cold area (the CMB Cold Spot) sits in the cosmic microwave background.
 
-*Wobbly-Bubble-Clusters* is an exploratory computational experiment asking whether these phenomena could arise from **the mechanical elastodynamics of spacetime itself**:
-* **We live inside a finite elastic bubble:** Our observable universe is modeled as a single spacetime bubble within a larger cluster of rotating, gently wobbling bubbles—much like one bubble inside a giant soap foam shaped by gentle nudges and friction from neighboring bubbles.
-* **A "rubber-band effect" replaces dark energy:** Rather than a cosmological constant ($\Lambda$), cosmic acceleration is driven by the elastic restoring tension of the spacetime membrane as it relaxes toward its natural equilibrium radius ($a_0 > 7.74$ at 95% CL, with best-fit $a_0 \approx 16.4$ when Cepheid calibrators are excluded).
-* **Self-critical falsification:** Earlier heuristic hypotheses in drafts v6–v8—such as an elastic boundary redshift ($z_{\mathrm{el}}$) and a $+2.09\,\mu\mathrm{K}$ Cold Spot E-mode polarization ring—have been explicitly tested against full-sky ESA Planck PR3 maps and retired where ruled out by data.
+*Wobbly-Bubble-Clusters* is an exploratory computational experiment. It imagines our observable universe as one elastic bubble in a larger cluster, much like one bubble inside a soap foam, and tests three consequences of that picture against public data:
+* **Elastic dark energy:** the tension of the bubble acts as dark energy and relaxes toward an equilibrium size $a_0$.
+* **A supernova pattern along the Cold Spot axis:** a contact with a neighbouring bubble could stretch space in that direction.
+* **The Cold Spot itself:** the contact could leave an imprint on the cosmic microwave background.
 
-*(For non-technical readers, accessible summaries are available in `/outreach` in both English and Finnish.)*
+**Where it stands in v9.2:** none of the three is detected at a level that favours the picture over $\Lambda$CDM. Elastic dark energy is allowed but not needed, the supernova pattern is a $2.8\sigma$ hint with no working explanation, and Planck shows no polarization ring around the Cold Spot.
+
+---
+
+## Summary of v9.2 Results
+
+| Script | Data | Result | Status |
+| :--- | :--- | :--- | :--- |
+| **`v9_expB` (v5)** | Pantheon+ (1,580 supernovae) or DES 5-year (1,820), DESI DR2 (13 numbers), CMB prior | $a_0 > 7.7$ or $a_0 > 7.5$ (95% CL). $\chi^2$ gain over $\Lambda$CDM: 2.0 or 3.0. Free $(w_0, w_a)$ gains 7.8 or 10.7 | Allowed, not preferred |
+| **`v9_expA` (v2)** | Pantheon+ (1,580 supernovae, $z > 0.01$), Cold Spot axis | $A_{\mathrm{CS}} = -0.0197 \pm 0.0071$ mag ($2.8\sigma$, $p = 0.0054$). $1.6\sigma$ without Pan-STARRS | Hint, to be tested with ZTF |
+| **`v9_expF`** | The same supernovae, compared with the CMB quadrupole | A stretch that starts late and stays would cause a quadrupole of 2,900 to 18,500 µK. About 10 µK is observed | Late stretch excluded |
+| **`v9_expD` (v3)** | Planck PR3 SMICA maps | $C_{\mathrm{pol}} = 0.005 \pm 0.021\ \mathrm{deg}^2$ | No ring seen. The hand-set value 0.12 is dropped |
+| **`v9_expE`** | ZTF SN Ia DR2, same axis | Rule fixed in advance, not yet run on real data | Next test |
+
+### Corrected or withdrawn since v9.1
+* **The $13.39\sigma$ ring exclusion is withdrawn.** The v9.1 script measured angles from east instead of north and could not detect a ring. The repaired script excludes $C_{\mathrm{pol}} = 0.12$ at $5.3\sigma$ if the contact makes the whole Cold Spot, and at about $2\sigma$ if it makes half of it.
+* **A late onset of the stretch does not avoid the CMB quadrupole.** The CMB records the whole stretch, however late it starts.
+* **$a_0 > 7.74$ is replaced by $a_0 > 7.7$.** The old fit used five DESI measurements twice.
+* **$S_8$ is no longer counted as support.** $\Lambda$CDM fits the lensing value equally well.
+* **The elastic redshift $z_{\mathrm{el}}$ stays retired**, as in v9 and v9.1.
+
+### What would drop the remaining parts
+* **Elastic dark energy:** free $(w_0, w_a)$ beats it by $\Delta\chi^2 > 12$ on the same data. The gap is now 5.8 with Pantheon+ and 7.8 with DES.
+* **Supernova axis:** the ZTF amplitude is above $-0.006$ mag and at least $2\sigma$ from $-0.020$ mag. The directional part of the picture is then dropped.
+
+No new module or free parameter will be added before the ZTF test is done.
 
 ---
 
 ## Repository Structure
 
 ### 1. Papers & Bibliography (`/papers`)
-* **Main Paper (`Wobbly-Bubble-Clusters_v9.1.pdf`):** Unified v9.1 technical report covering the covariant elastic dark energy equation of state $w(a)$, the Cold Spot axis-locked supernova quadrupole, direct ESA Planck PR3 SMICA temperature/polarization checks, full audit of Experiments 1–15, and falsification rules.
-* **Comparative Supplement (`Wobbly-Bubble-Clusters_Comparative_Analysis_v9.1_Supplement.pdf`):** Literature comparison against relativistic elastic dark energy (Bucher & Spergel 1999; Battye & Moss 2007, 2009), *Strained State Cosmology* (Tartaglia & Radicella), cosmic bubble collision models (Feeney et al.; Czech et al.; Wainwright et al.), Cold Spot lensing & polarization studies (Vielva et al. 2010; Farhang & Movahed 2021; da Silveira Ferreira & Owusu 2026), KiDS-Legacy (2025) $S_8$ growth constraints, and DESI DR2 (2025) BAO measurements.
-* **BibTeX Catalog (`Wobbly-Bubble-Clusters_References_v4.bib`):** Complete 17-entry bibliography with arXiv and DOI identifiers.
+* **Main paper (`Wobbly-Bubble-Clusters_v9.2.pdf`):** the three tests, the corrections to v9.1 and the falsification rules.
+* **Bibliography (`Wobbly-Bubble-Clusters_References_v5.bib`):** 33 entries with DOI or arXiv identifiers.
+* **Comparative supplement (`Wobbly-Bubble-Clusters_Comparative_Analysis_v9.1_Supplement.pdf`):** comparison with related models in the literature. *Written for v9.1 and not yet updated. Where it differs from the v9.2 paper, the paper is right.*
 
-### 2. Verification Scripts (`/scripts`)
-* **`v9_expA_cold_spot_axis_quadrupole.py`:** Computes exact luminosity distance integrals for Pantheon+ SH0ES Hubble-flow supernovae ($N = 1580$, $z > 0.01$, full `STAT+SYS` covariance) and tests the *a priori* quadrupole aligned with the Planck CMB Cold Spot axis ($l = 207.8^\circ, b = -56.3^\circ$).
-* **`v9_expB_elastic_w_a_desi_dr2_joint-v4.py`:** Joint likelihood fit of the covariant elastic equation of state $w(a) = -1 + \frac{2}{3}\frac{a}{a_0 - a}$ against all 13 DESI DR2 (2025) BAO observables, the 3-parameter compressed Planck CMB prior ($\theta_*, \omega_b, \omega_{bc}$), and Pantheon+ Hubble-flow supernovae ($N = 1624$, excluding 77 Cepheid calibrators), plus linear growth predictions ($\sigma_8, S_8$).
-* **`v9_expC_consistent_cold_spot_emode.py`:** Intermediate consistency check removing core double-counting from earlier v6/v7 Cold Spot profiles and enforcing `absolute_sigma=True`.
-* **`v9_expD_planck_pr3_cold_spot_emode-v2.py`:** Direct measurement of radial temperature $\Delta T(\theta)$ and tangential polarization $E_r(\theta), B_r(\theta)$ profiles around the Cold Spot from official ESA Planck PR3 SMICA full-sky FITS maps (`NSIDE=2048`), including COSMO-to-IAU $U$-sign conversion, synthetic ring injection self-test, and 500 high-latitude control apertures.
+### 2. Scripts (`/scripts`)
+* **`v9_expA_cold_spot_axis_quadrupole-v2.py`:** fits the supernova pattern on the Cold Spot axis ($l = 207.8^\circ$, $b = -56.3^\circ$) with the full Pantheon+ covariance and repeats it with every check quoted in the paper.
+* **`v9_expB_elastic_vs_w0wa-v5.py`:** fits $\Lambda$CDM, the elastic law $w(a) = -1 + \frac{2}{3}\frac{a}{a_0 - a}$ and free $(w_0, w_a)$ to identical data and applies the drop rule.
+* **`v9_expD_planck_pr3_cold_spot_emode-v3.py`:** measures temperature and polarization in rings around the Cold Spot. It first checks that it can recover an independently made ring, and stops if it cannot.
+* **`v9_expE_ztf_axis_test.py`:** the ZTF test, with its rule fixed before the data are examined.
+* **`v9_expF_stretch_history_vs_cmb.py`:** calculates the CMB quadrupole that a real stretch of space would cause.
+
+Experiment C is retired, because its temperature profile was typed in by hand. The v9.1 scripts, including the ring script with the error, stay available in the [v9.1 version of this repository](https://github.com/SVille72/wobbly-bubble-clusters/tree/4b3650bd51d8a0e25b6be6ef0238d3237d5fae10/scripts).
 
 ### 3. Outreach Articles (`/outreach`)
-* **English Popular Article (`Does_Our_Universe_Live_Inside_a_Soap_Bubble_Cluster_EN_v4.pdf`):** Illustrated layman overview of the mental model, surviving signals, retired hypotheses, and upcoming ZTF supernova test.
-* **Finnish Popular Article (`Elaako_maailmankaikkeutemme_saippuakuplaryppaassa_FI_v4.pdf`):** Kuvitettu kansantajuinen artikkeli suomeksi.
+* **English (`Does_Our_Universe_Live_Inside_a_Soap_Bubble_Cluster_EN_v4.pdf`)** and **Finnish (`Elaako_maailmankaikkeutemme_saippuakuplaryppaassa_FI_v4.pdf`):** popular articles about the picture. *Written before v9.2 and not yet updated, so they still give some withdrawn numbers.*
 
 ---
 
-## Summary of Audited v9.1 Benchmarks
+## Quickstart
 
-| Module / Script | Dataset / Observable | Key Result | Status / Interpretation |
-| :--- | :--- | :--- | :--- |
-| **`v9_expB` (v4)** | DESI DR2 (13 bins) + Planck CMB + Pantheon+ ($N=1624$, no Cepheids) | $a_0 > 7.74$ (95% CL); best fit $a_0 = 16.4$ ($\Delta\chi^2 = -2.33$) | Consistent with $\Lambda$CDM; $a_0 = 9.08$ remains allowed |
-| **`v9_expB` (v4)** | Linear Growth ($\sigma_8, S_8$ at $a_0 = 9.08$) | $\sigma_8 = 0.792$, $S_8 = 0.811$ | Matches KiDS-Legacy (2025) $S_8 = 0.815^{+0.016}_{-0.021}$ |
-| **`v9_expA`** | Pantheon+ SH0ES ($N=1580$, exact distances, Cold Spot axis) | $A_{\mathrm{CS}} = -0.01973 \pm 0.00710\,\mathrm{mag}$ ($2.78\sigma, p = 0.0054$) | Strongest directional signal; falsifiable with ZTF |
-| **`v9_expC`** | Cold Spot Profile Consistency Audit (`absolute_sigma=True`) | Removes core double-counting ($\alpha_{\mathrm{sub}} = 47.9 \pm 10.4\,\mu\mathrm{K}$) | Transitional diagnostic leading to full FITS test |
-| **`v9_expD` (v2)** | Official ESA Planck PR3 SMICA Full-Sky FITS (`NSIDE=2048`) | $C_{\mathrm{pol}} = -0.0041 \pm 0.0093\,\mathrm{deg}^2$ ($13.39\sigma$ vs. $C_{\mathrm{pol}}=0.12$) | Consistent with null polarization (Vielva et al. 2010) |
-| **Retired (v6/v7)** | Elastic Boundary Redshift $z_{\mathrm{el}}$ (Exps. 6 & 9) | Violates BBN & COBE/FIRAS CMB blackbody spectrum | **Explicitly retired** in v9/v9.1 |
-
----
-
-## Quickstart: Running the Verification Scripts
-
-1. Clone the repository and install dependencies (including `healpy` for Planck FITS maps):
+1. Clone the repository and install the dependencies:
    ```bash
    git clone https://github.com/SVille72/wobbly-bubble-clusters.git
    cd wobbly-bubble-clusters
    pip install -r requirements.txt
    ```
-2. Run any of the four v9/v9.1 verification scripts from `/scripts` (scripts `A` and `B` automatically clone `PantheonPlusSH0ES/DataRelease`, and script `D` downloads the official Planck PR3 SMICA map from ESA PLA):
+2. Run the scripts. Each one downloads its own public data. The Planck maps are about 2 GB.
    ```bash
-   python scripts/v9_expA_cold_spot_axis_quadrupole.py
-   python scripts/v9_expB_elastic_w_a_desi_dr2_joint-v4.py
-   python scripts/v9_expC_consistent_cold_spot_emode.py
-   python scripts/v9_expD_planck_pr3_cold_spot_emode-v2.py
+   python scripts/v9_expA_cold_spot_axis_quadrupole-v2.py
+   python scripts/v9_expB_elastic_vs_w0wa-v5.py
+   python scripts/v9_expD_planck_pr3_cold_spot_emode-v3.py          # add --wmap for a small, quick check on WMAP maps
+   python scripts/v9_expF_stretch_history_vs_cmb.py
+   python scripts/v9_expE_ztf_axis_test.py --mock                   # simulated supernovae only
    ```
+   Without `--mock`, the last script runs the real ZTF test.
 
-## Acknowledgments & Contact
-Large language model assistants were used for Python script generation, numerical debugging, and manuscript formatting; all physical hypotheses, analytical choices, and repository commits were directed and verified by the author. Constructive scientific critique and independent falsification tests are warmly welcomed.
+## Use of AI & Contact
+An AI assistant (Claude, Anthropic) reviewed the earlier versions, wrote the v9.2 scripts, worked out the calculation in section 3.2 of the paper and drafted its text. The physical picture and the choice of ideas to test are the author's. Constructive scientific critique and independent falsification tests are warmly welcomed.
