@@ -1,9 +1,11 @@
 cff-version: 1.2.0
 message: "If you use this software, equations, or analysis scripts in your research, please cite it as below."
 authors:
-  - alias: "SVille72"
+  - family-names: "Saari"
+    given-names: "Ville"
+    alias: "SVille72"
 title: "Wobbly-Bubble-Clusters: Cosmological Model of an Elastic, Rotating Bubble Cluster and Empirical Tests"
-version: 8.0.0
-date-released: 2026-12-27
-url: "https://github.com"
+version: 9.1.0
+date-released: 2026-12-28
+url: "https://github.com/SVille72/wobbly-bubble-clusters"
 license: MIT
