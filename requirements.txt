@@ -3,3 +3,6 @@ scipy>=1.10.0
 pandas>=2.0.0
 matplotlib>=3.7.0
 healpy>=1.16.0
+astropy>=5.0
+camb>=1.5.0
+ztfcosmo>=1.3.0
